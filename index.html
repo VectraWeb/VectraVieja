@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VectraWeb - Desarrollo Web Profesional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="icon" type="image/x-icon" href="icono(V).png" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container">
+        <button class="logo" onclick="scrollToTop()">
+          <span>VectraWeb</span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#servicios">Servicios</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacto">Contacto</a>
+          <button id="themeToggle" aria-label="Cambiar tema">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="moon-icon"
+            >
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+            </svg>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="sun-icon"
+            >
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2" />
+              <path d="M12 20v2" />
+              <path d="m4.93 4.93 1.41 1.41" />
+              <path d="m17.66 17.66 1.41 1.41" />
+              <path d="M2 12h2" />
+              <path d="M20 12h2" />
+              <path d="m6.34 17.66-1.41 1.41" />
+              <path d="m19.07 4.93-1.41 1.41" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <video autoplay muted loop class="video-background">
+        <source src="4733-179738669.mp4" type="video/mp4" />
+      </video>
+
+      <div class="hero-content">
+        <h1 class="fade-in">
+          Transformamos tu<br /><span class="gradient-text"
+            >Visión Digital</span
+          >
+        </h1>
+        <p class="fade-in-delay">
+          Desarrollamos sitios web profesionales y tiendas online que impulsan
+          tu crecimiento y maximizan tu presencia digital con soluciones a
+          medida.
+        </p>
+        <div class="hero-buttons fade-in-delay">
+          <a href="#contacto" class="btn btn-primary pulse">Contáctanos</a>
+          <a href="#servicios" class="btn btn-outline">Ver Servicios</a>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" onclick="scrollToSection('servicios')">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+      <div class="container">
+        <h2>Nuestros Servicios</h2>
+        <div class="services-grid">
+          <div class="service-card slide-in-left">
+            <div class="service-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="64"
+                height="64"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg>
+            </div>
+            <h3>Páginas Web Profesionales</h3>
+            <p>
+              Diseñamos sitios web modernos, responsivos y optimizados para
+              conversión. Creamos experiencias digitales únicas que conectan con
+              tu audiencia y reflejan la esencia de tu marca.
+            </p>
+            <ul>
+              <li>Diseño Personalizado y Único</li>
+              <li>Optimización SEO Avanzada</li>
+              <li>Responsive Design</li>
+              <li>Soporte y Mantenimiento Continuo</li>
+            </ul>
+          </div>
+          <div class="service-card slide-in-right">
+            <div class="service-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="64"
+                height="64"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+                <path d="M3 6h18" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+            </div>
+            <h3>Tiendas Online en Tienda Nube</h3>
+            <p>
+              Implementamos soluciones e-commerce completas optimizadas para
+              maximizar conversiones. Desde la configuración inicial hasta la
+              integración de métodos de pago y envío.
+            </p>
+            <ul>
+              <li>Configuración Completa</li>
+              <li>Integración de Pagos</li>
+              <li>Gestión de Productos</li>
+              <li>Soporte Técnico Especializado</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-us">
+      <div class="container">
+        <h2>¿Por qué elegirnos para tu proyecto digital?</h2>
+        <div class="why-us-grid">
+          <div class="why-us-card fade-up">
+            <div class="why-us-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                <path d="M2 12h20" />
+              </svg>
+            </div>
+            <h3>Presencia 24/7</h3>
+            <p>
+              Tu negocio disponible para tus clientes en todo momento, generando
+              oportunidades incluso mientras duermes.
+            </p>
+          </div>
+          <div class="why-us-card fade-up">
+            <div class="why-us-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </div>
+            <h3>Mayor Alcance</h3>
+            <p>
+              Expande tu mercado y llega a más clientes potenciales en cualquier
+              lugar del mundo.
+            </p>
+          </div>
+          <div class="why-us-card fade-up">
+            <div class="why-us-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="48"
+                height="48"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <path d="m9 11 3 3L22 4" />
+              </svg>
+            </div>
+            <h3>Profesionalismo</h3>
+            <p>
+              Proyecta una imagen profesional y construye confianza con tus
+              clientes desde el primer contacto.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2 class="section-title">Nuestros Trabajos</h2>
+        <div class="portfolio-grid">
+
+          <a target="_blank" class="portfolio-card scale-in">
+            <div class="card-header">
+              <img src="imperiosur.png" alt="ImperioSur" class="portfolio-image"
+              />
+            </div>
+            <div class="portfolio-content">
+              <h3>ImperioSur</h3>
+            </div>
+          </a>
+
+          <a target="_blank" class="portfolio-card scale-in">
+            <div class="card-header">
+              <img src="sheepshoes.png" alt="Sheep Shoes" class="portfolio-image" />
+            </div>
+            <div class="portfolio-content">
+              <h3>Sheep Shoes</h3>
+            </div>
+          </a>
+
+          <a target="_blank" class="portfolio-card scale-in">
+            <div class="card-header">
+              <img src="tymgroup.png" alt="Sheep Shoes" class="portfolio-image" />
+            </div>
+            <div class="portfolio-content">
+              <h3>T&M Group SRL</h3>
+            </div>
+          </a>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+      <div class="container">
+        <h2>Preguntas Frecuentes</h2>
+        <div class="faq-grid">
+          <div class="faq-card fade-up">
+            <h3>¿Cuánto tiempo toma desarrollar un sitio web?</h3>
+            <p>
+              El tiempo de desarrollo varía según la complejidad del proyecto,
+              pero generalmente entre 4-7 días para asegurar la mejor calidad y
+              atención a los detalles.
+            </p>
+          </div>
+          <div class="faq-card fade-up">
+            <h3>¿Qué incluye el servicio?</h3>
+            <p>
+              Nuestro servicio incluye diseño personalizado, desarrollo
+              responsive, optimización SEO básica y capacitación completa para
+              gestionar tu sitio.
+            </p>
+          </div>
+          <div class="faq-card fade-up">
+            <h3>¿Ofrecen mantenimiento?</h3>
+            <p>
+              Sí, ofrecemos planes de mantenimiento mensual que incluyen
+              actualizaciones de seguridad, backups, modificaciones menores y
+              soporte técnico prioritario.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+      <div class="container">
+        <h2>Contacto</h2>
+        <div class="contact-info">
+          <div class="contact-card fade-up">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              />
+            </svg>
+            <div>
+              <h3>Teléfono</h3>
+              <p>3462-365085</p>
+            </div>
+          </div>
+          <div class="contact-card fade-up">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <div>
+              <h3>Email</h3>
+              <p>vectraweb00@gmail.com</p>
+            </div>
+          </div>
+        </div>
+        <form
+          id="contactForm"
+          class="contact-form fade-up"
+          action="https://formsubmit.co/el/jukimu"
+          method="POST"
+        >
+          <div class="form-group">
+            <label for="name">Nombre</label>
+            <input type="text" id="name" name="name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Mensaje</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+
+          <!-- Campo antispam -->
+          <input type="text" name="_honey" style="display: none" />
+
+          <!-- Evita el captcha de FormSubmit -->
+          <input type="hidden" name="_captcha" value="false" />
+
+          <!-- Redirección después de enviar -->
+
+          <button type="submit" class="btn btn-primary">Enviar Mensaje</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="social-icons">
+        <a href="https://wa.me/543462365085" target="_blank"
+          ><i class="fab fa-whatsapp"></i
+        ></a>
+        <a href="https://www.instagram.com/vectra.web/"
+          ><i class="fab fa-instagram"></i
+        ></a>
+      </div>
+      <p></p>
+      <p class="aviso-copyright">&copy; 2025 VectraWeb. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
